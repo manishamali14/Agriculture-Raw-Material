@@ -91,11 +91,10 @@ Based on what I found:
 
 Things I'd improve in this project:
 
-* Find the units for each commodity so prices can be compared properly
-* Find more complete data for the series that end in 2017 and 2018
-* Check why wood pulp stays flat for so long
-* Adjust prices for inflation
+* Find the units for each commodity, since cotton and rubber look tiny next to the others
+* Get more complete data for the series that end in 2017 and 2018
 * Try some simple forecasting
+
 
 ## How to Run
 
